@@ -1419,3 +1419,141 @@ footer a:hover {
         font-size: 30px;
     }
 }
+
+/* =================================
+   CONSULTING SERVICES - NEW LAYOUT
+================================= */
+
+.consulting-services {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.consulting-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 30px;
+    padding: 36px;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 20px 50px rgba(0,0,0,.20);
+    transition: all .35s ease;
+}
+
+.consulting-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255,255,255,.09);
+    border-color: rgba(201,184,156,.30);
+    box-shadow: 0 30px 65px rgba(0,0,0,.30);
+}
+
+.consulting-number {
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+    line-height: 1;
+    color: #c9b89c;
+    margin-bottom: 24px;
+}
+
+.consulting-card h3 {
+    color: var(--cream);
+    font-size: 25px;
+    line-height: 1.3;
+    margin-bottom: 16px;
+}
+
+.consulting-card p {
+    color: rgba(248,245,240,.75);
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.consulting-card .service-link {
+    margin-top: auto;
+    padding-top: 10px;
+    align-self: flex-start;
+}
+
+.consulting-full {
+    grid-column: 1 / -1;
+}
+
+
+/* FREE ASSESSMENT CTA */
+
+.assessment-cta {
+    margin-top: 55px;
+    padding: 45px;
+    text-align: center;
+    border-radius: 30px;
+    background: rgba(255,255,255,.04);
+    border: 1px solid rgba(201,184,156,.20);
+}
+
+.assessment-cta h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 36px;
+    line-height: 1.2;
+    color: var(--cream);
+    margin-bottom: 16px;
+}
+
+.assessment-cta p {
+    color: rgba(248,245,240,.75);
+    font-size: 17px;
+    max-width: 650px;
+    margin: 0 auto 28px;
+}
+
+.assessment-cta .btn {
+    padding: 17px 32px;
+}
+
+
+/* CONSULTING SERVICES - MOBILE */
+
+@media (max-width: 900px) {
+
+    .consulting-services {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .consulting-card {
+        padding: 28px;
+        border-radius: 24px;
+    }
+
+    .consulting-number {
+        font-size: 34px;
+        margin-bottom: 18px;
+    }
+
+    .consulting-card h3 {
+        font-size: 22px;
+    }
+
+    .consulting-card p {
+        font-size: 16px;
+    }
+
+    .assessment-cta {
+        margin-top: 35px;
+        padding: 32px 24px;
+        border-radius: 24px;
+    }
+
+    .assessment-cta h3 {
+        font-size: 28px;
+    }
+
+    .assessment-cta .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
