@@ -1483,6 +1483,10 @@ footer a:hover {
     grid-column: 1 / -1;
 }
 
+.consulting-card[id] {
+    scroll-margin-top: 120px;
+}
+
 
 /* FREE ASSESSMENT CTA */
 
@@ -1664,3 +1668,5 @@ footer .footer-cta:hover {
         width: 100%;
     }
 }
+
+
